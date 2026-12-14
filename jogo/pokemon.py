@@ -7,8 +7,6 @@ class Pokemon:
         self.ataque = dados["ataque"]
         self.defesa = dados["defesa"]
         self.velocidade = dados["velocidade"]
-        self.ataque_especial = dados["ataque_especial"]
-        self.defesa_especial = dados["defesa_especial"]
         self.ataques = dados["ataques"]
 
     def receber_dano(self, dano):
